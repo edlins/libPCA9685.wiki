@@ -1,6 +1,6 @@
 Welcome to the libPCA9685 wiki!
 
-### RELEASES
+### RELEASE PROCESS
 
 #### LOCAL
 - Delete `develop` on local
