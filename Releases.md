@@ -22,4 +22,4 @@ Welcome to the libPCA9685 wiki!
 - Push new `develop`
 
 #### ORIGIN
-- Create new `release` on `origin`
+- Create new `release` from `master` on `origin`
