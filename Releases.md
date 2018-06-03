@@ -23,3 +23,6 @@ Welcome to the libPCA9685 wiki!
 
 #### ORIGIN
 - Create new `release` from `master` on `origin`
+
+#### NETINST NOTE
+- At least one `netinst.sh` script exists only on `develop`, so it's path is coded as on `develop` in `picontrol-netinst`.  When this script migrates to `master` the path should be updated to `master`.
